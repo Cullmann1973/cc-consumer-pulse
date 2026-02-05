@@ -95,7 +95,7 @@ export const recentFeedback: Feedback[] = [
   {
     id: 1,
     product: "Hydra Glow Serum",
-    brand: "Clinique",
+    brand: "Luxe Skin",
     category: "Packaging Leak",
     time: "2 hours ago",
     platform: "Amazon",
@@ -105,7 +105,7 @@ export const recentFeedback: Feedback[] = [
   {
     id: 2,
     product: "Vitamin C Booster",
-    brand: "Origins",
+    brand: "Pure Botanics",
     category: "Product Quality",
     time: "3 hours ago",
     platform: "Internal",
@@ -115,7 +115,7 @@ export const recentFeedback: Feedback[] = [
   {
     id: 3,
     product: "Night Repair Cream",
-    brand: "Estee Lauder",
+    brand: "Chris Cosmetics",
     category: "Texture",
     time: "5 hours ago",
     platform: "Reddit",
@@ -125,7 +125,7 @@ export const recentFeedback: Feedback[] = [
   {
     id: 4,
     product: "Matte Lipstick",
-    brand: "MAC",
+    brand: "Studio Color",
     category: "Color Match",
     time: "6 hours ago",
     platform: "TikTok",
@@ -134,8 +134,8 @@ export const recentFeedback: Feedback[] = [
   },
   {
     id: 5,
-    product: "Double Wear Foundation",
-    brand: "Estee Lauder",
+    product: "All Day Foundation",
+    brand: "Chris Cosmetics",
     category: "Performance",
     time: "8 hours ago",
     platform: "Amazon",
@@ -144,8 +144,8 @@ export const recentFeedback: Feedback[] = [
   },
   {
     id: 6,
-    product: "Dramatically Different Moisturizer",
-    brand: "Clinique",
+    product: "Daily Moisture Balance",
+    brand: "Luxe Skin",
     category: "Packaging",
     time: "10 hours ago",
     platform: "Reddit",
@@ -165,9 +165,9 @@ export const trendData: TrendData[] = [
 ];
 
 export const brandDistribution = [
-  { name: "Estee Lauder", value: 35, color: "#6366f1" },
-  { name: "Clinique", value: 28, color: "#a855f7" },
-  { name: "MAC", value: 18, color: "#ec4899" },
-  { name: "Origins", value: 12, color: "#f59e0b" },
+  { name: "Chris Cosmetics", value: 35, color: "#6366f1" },
+  { name: "Luxe Skin", value: 28, color: "#a855f7" },
+  { name: "Studio Color", value: 18, color: "#ec4899" },
+  { name: "Pure Botanics", value: 12, color: "#f59e0b" },
   { name: "Other", value: 7, color: "#22c55e" },
 ];

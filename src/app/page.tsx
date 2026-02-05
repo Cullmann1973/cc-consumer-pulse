@@ -98,13 +98,13 @@ function MetricCard({
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay: index * 0.1 }}
-      className="glass-card rounded-xl p-5"
+      className="glass-card rounded-xl p-5 overflow-hidden"
     >
-      <p className="text-[#a3a3a3] text-sm">{label}</p>
-      <div className="mt-2 flex items-end gap-3">
-        <span className="text-3xl font-bold">{value}</span>
+      <p className="text-[#a3a3a3] text-sm truncate">{label}</p>
+      <div className="mt-2 flex flex-wrap items-end gap-x-3 gap-y-1">
+        <span className="text-2xl sm:text-3xl font-bold">{value}</span>
         <span
-          className={`text-sm flex items-center gap-1 ${
+          className={`text-xs sm:text-sm flex items-center gap-1 ${
             changeType === "positive"
               ? "text-green-400"
               : changeType === "negative"
@@ -113,14 +113,14 @@ function MetricCard({
           }`}
         >
           {changeType === "positive" ? (
-            <TrendingUp className="w-4 h-4" />
+            <TrendingUp className="w-3 h-3 sm:w-4 sm:h-4 flex-shrink-0" />
           ) : changeType === "negative" ? (
-            <TrendingDown className="w-4 h-4" />
+            <TrendingDown className="w-3 h-3 sm:w-4 sm:h-4 flex-shrink-0" />
           ) : null}
           {change}
         </span>
       </div>
-      <p className="text-xs text-[#666] mt-1">{subtext}</p>
+      <p className="text-xs text-[#666] mt-1 truncate">{subtext}</p>
     </motion.div>
   );
 }
@@ -199,23 +199,23 @@ export default function ConsumerPulsePage() {
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: 0.5 + index * 0.1 }}
-                  className="flex items-center justify-between p-4 bg-[#0f0f0f] rounded-lg hover:bg-[#1a1a1a] transition-colors cursor-pointer"
+                  className="flex items-center justify-between p-4 bg-[#0f0f0f] rounded-lg hover:bg-[#1a1a1a] transition-colors cursor-pointer gap-3 overflow-hidden"
                 >
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 rounded-lg bg-red-500/10 flex items-center justify-center">
-                      <AlertCircle className="w-6 h-6 text-red-400" />
+                  <div className="flex items-center gap-3 sm:gap-4 min-w-0 flex-1">
+                    <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-lg bg-red-500/10 flex items-center justify-center flex-shrink-0">
+                      <AlertCircle className="w-5 h-5 sm:w-6 sm:h-6 text-red-400" />
                     </div>
-                    <div>
-                      <h4 className="font-medium">{issue.title}</h4>
-                      <p className="text-sm text-[#666]">{issue.products}</p>
+                    <div className="min-w-0">
+                      <h4 className="font-medium truncate">{issue.title}</h4>
+                      <p className="text-sm text-[#666] truncate">{issue.products}</p>
                     </div>
                   </div>
-                  <div className="text-right">
-                    <p className="text-2xl font-bold">{issue.count}</p>
+                  <div className="text-right flex-shrink-0">
+                    <p className="text-xl sm:text-2xl font-bold">{issue.count}</p>
                     <p className="text-xs text-[#666]">reports</p>
                   </div>
                   <span
-                    className={`text-sm ${
+                    className={`text-sm flex-shrink-0 ${
                       issue.changeType === "positive" ? "text-green-400" : "text-red-400"
                     }`}
                   >
@@ -390,14 +390,14 @@ export default function ConsumerPulsePage() {
                   transition={{ delay: index * 0.05 }}
                   className="p-4 bg-[#0f0f0f] rounded-lg hover:bg-[#1a1a1a] transition-colors"
                 >
-                  <div className="flex items-start justify-between mb-2">
-                    <div>
-                      <h4 className="font-medium">{feedback.product}</h4>
-                      <p className="text-xs text-[#666]">
+                  <div className="flex items-start justify-between mb-2 gap-2">
+                    <div className="min-w-0 flex-1">
+                      <h4 className="font-medium truncate">{feedback.product}</h4>
+                      <p className="text-xs text-[#666] truncate">
                         {feedback.brand} | {feedback.category}
                       </p>
                     </div>
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-2 flex-shrink-0">
                       <span className="text-xs text-[#666]">{feedback.time}</span>
                       <PlatformBadge platform={feedback.platform} />
                     </div>
